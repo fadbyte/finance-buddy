@@ -1,1 +1,3 @@
-/* Finance Buddy — styling is via Tailwind (CDN) + inline. This file keeps the index.html stylesheet link valid. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
